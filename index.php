@@ -77,7 +77,7 @@
                 </div>
             </div>
             <div class="projeto-card">
-                <span class="status andamento">Em andamento</span>
+                <span class="status concluido">Concluido</span>
                 <h3>Cadastros de Ninjas</h3>
                 <p>Sistema em Java com foco em orientação a objetos, percistencia em bancos de dados e springboot.</p>
                 <div class="tecnologias-usadas">
