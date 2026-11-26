@@ -16,7 +16,7 @@
             <div class="hero-redes">
                 <a href="https://github.com/Matheuscordeiroreis" target="_blank"><i class="bi bi-github"></i></a>
                 <a href="https://www.linkedin.com/in/matheus-cordeiro-reis-3021991b2/" target="_blank"><i class="bi bi-linkedin"></i></a>
-                <a href="mailto:cordeiroreism14@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+                <a href="mailto:contato@matheuscordeiroreis.dev.br"><i class="bi bi-envelope-fill"></i></a>
             </div>
         </div>
         <div class="hero-direita">
@@ -118,7 +118,7 @@
         <h2>Contato</h2>
         <ul class="contato-lista">
             <li><i class="bi bi-telephone-fill"></i> (28) 99914-2826</li>
-            <li><i class="bi bi-envelope-at-fill"></i> cordeiroreism14@gmail.com</li>
+            <li><i class="bi bi-envelope-at-fill"></i>contato@matheuscordeiroreis.dev.br</li>
             <li><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/matheus-cordeiro-reis-3021991b2/" target="_blank">LinkedIn</a></li>
             <li><i class="bi bi-github"></i> <a href="https://github.com/Matheuscordeiroreis" target="_blank">GitHub</a></li>
         </ul>
