@@ -113,7 +113,7 @@
             </div>
             <div class="item-formacao">
                 <h3>Java 10x</h3>
-                <span>Java 10x • Concluído • <a href="https://aluno.java10x.dev/certificates/xBmJl">Ver certificado</a></span>
+                <span>Java 10x • Concluído • <a href="certificados/certificados.php" target = "_blank">Ver certificado</a></span>
             </div>
         </section>
     </div>
