@@ -111,6 +111,10 @@
                 <h3>HTML Developer</h3>
                 <span>DIO.me • Concluído • <a href="https://hermes.dio.me/certificates/2QCUMR4D.pdf">Ver certificado</a></span>
             </div>
+            <div class="item-formacao">
+                <h3>Java 10x</h3>
+                <span>Java 10x • Concluído • <a href="https://aluno.java10x.dev/certificates/xBmJl">Ver certificado</a></span>
+            </div>
         </section>
     </div>
 
