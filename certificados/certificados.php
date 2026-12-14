@@ -46,7 +46,7 @@
 <body>
     <main>
         <h1>Minha imagem</h1>
-        <img src="../assents/Captura de Tela 2026-12-14 às 00.43.59.png" alt="Certificado">
+        <img src="../assents/Captura de Tela 2026-12-14 às 00.43.59.png" alt="Certificado " target = "_blank" >
     </main>
 </body>
 </html>
