@@ -97,8 +97,8 @@
         <section id="formacoes" class="section-card">
             <h2>Formação</h2>
             <div class="item-formacao">
-                <h3>Ciência da Computação</h3>
-                <span>Universidade Católica de Brasília • Em andamento</span>
+                <h3>Análise e desenvolvimento de sistemass</h3>
+                <span>FIAP • Em andamento</span>
             </div>
             <div class="item-formacao">
                 <h3>Técnico em Informática</h3>
